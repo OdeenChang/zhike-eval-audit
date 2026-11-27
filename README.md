@@ -1,6 +1,9 @@
 # Zhike-EvalAudit: Forensic Evaluation & Low-Resource 7B QLoRA Engineering Case Study
 
-> **Technical Paper (PDF):** [The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning](./paper/The_Resolution_Blind_Spot.pdf)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24575448.svg)](https://doi.org/10.5281/zenodo.24575448)
+
+> **Published Preprint (Zenodo DOI):** [10.5281/zenodo.24575448](https://doi.org/10.5281/zenodo.24575448) — *The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning* (Yuyang Zhang, Baosong Fan)
+> **Local PDF:** [`paper/The_Resolution_Blind_Spot.pdf`](./paper/The_Resolution_Blind_Spot.pdf)
 > **Reusable Audit CLI:** [`sft_audit/sft_audit.py`](./sft_audit/sft_audit.py)
 
 ---
@@ -75,3 +78,16 @@ python sft_audit/sft_audit.py mcnemar --results objective_bench_results.json --m
 - [`paper/The_Resolution_Blind_Spot.pdf`](./paper/The_Resolution_Blind_Spot.pdf) — Full 8-page technical paper (LaTeX-compiled).
 - [`sft_audit/sft_audit.py`](./sft_audit/sft_audit.py) — Standalone CPU-only four-gate statistical auditor (`numpy`, `scipy`).
 - [`figures/`](./figures/) — High-resolution (300 DPI) audit visualizations.
+
+## Citation
+
+```bibtex
+@misc{zhang2026resolution,
+  author       = {Zhang, Yuyang and Fan, Baosong},
+  title        = {The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning},
+  year         = {2026},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24575448},
+  url          = {https://doi.org/10.5281/zenodo.24575448}
+}
+```
