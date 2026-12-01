@@ -1,8 +1,10 @@
 # Zhike-EvalAudit: Forensic Evaluation & Low-Resource 7B QLoRA Engineering Case Study
 
+[![arXiv](https://img.shields.io/badge/arXiv-2611.37140-b31b1b.svg)](https://arxiv.org/abs/2611.37140)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24575448.svg)](https://doi.org/10.5281/zenodo.24575448)
 
-> **Published Preprint (Zenodo DOI):** [10.5281/zenodo.24575448](https://doi.org/10.5281/zenodo.24575448) — *The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning* (Yuyang Zhang, Baosong Fan)
+> **arXiv Preprint:** [arXiv:2611.37140 [cs.AI, cs.CL, cs.CR, cs.LG]](https://arxiv.org/abs/2611.37140) — *The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning* (Yuyang Zhang, Baosong Fan)
+> **Zenodo Archive (DOI):** [10.5281/zenodo.24575448](https://doi.org/10.5281/zenodo.24575448)
 > **Local PDF:** [`paper/The_Resolution_Blind_Spot.pdf`](./paper/The_Resolution_Blind_Spot.pdf)
 > **Reusable Audit CLI:** [`sft_audit/sft_audit.py`](./sft_audit/sft_audit.py)
 
@@ -82,12 +84,15 @@ python sft_audit/sft_audit.py mcnemar --results objective_bench_results.json --m
 ## Citation
 
 ```bibtex
-@misc{zhang2026resolution,
-  author       = {Zhang, Yuyang and Fan, Baosong},
-  title        = {The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning},
-  year         = {2026},
-  publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.24575448},
-  url          = {https://doi.org/10.5281/zenodo.24575448}
+@article{zhang2026resolution,
+  author        = {Zhang, Yuyang and Fan, Baosong},
+  title         = {The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning},
+  journal       = {arXiv preprint arXiv:2611.37140},
+  year          = {2026},
+  eprint        = {2611.37140},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  doi           = {10.48550/arXiv.2611.37140},
+  url           = {https://arxiv.org/abs/2611.37140}
 }
 ```
